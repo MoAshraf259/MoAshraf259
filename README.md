@@ -1,37 +1,31 @@
-# Mohamed Ashraf
+<a href="https://moashraf259.github.io/Portfolio/">
+  <img src="assets/profile-header.png" alt="Mohamed Ashraf — DevOps and Platform Engineer, Cairo" width="900" />
+</a>
 
-**DevOps & Platform Engineer**
+I look after GPU workloads on Azure and GitLab runners on Kubernetes. I've also supported production releases on Amazon EKS.
 
-I build and operate AWS and Kubernetes platforms. I use Terraform and Ansible to automate infrastructure and GitOps to make deployments repeatable.
+[Portfolio ↗](https://moashraf259.github.io/Portfolio/)
 
-[View my portfolio](https://moashraf259.github.io/Portfolio/)
+## Projects
 
-## Selected DevOps work
+<p>
+  <a href="projects.md#azure-gpu-platform"><img src="assets/azure-gpu.png" alt="Azure GPU platform — Kubernetes workloads on NVIDIA A100" width="380" /></a>
+  <a href="projects.md#self-hosted-gitlab-ci"><img src="assets/gitlab-ci.png" alt="Self-hosted GitLab CI — Kubernetes runners, container builds, and GitOps" width="380" /></a>
+</p>
+<p>
+  <a href="projects.md#amazon-eks-releases"><img src="assets/eks-releases.png" alt="Amazon EKS releases — production rollouts with Helm and Argo CD" width="380" /></a>
+  <a href="projects.md#elastic-stack-monitoring"><img src="assets/observability.png" alt="Elastic Stack monitoring — Elasticsearch, Beats, Heartbeat, and Kibana" width="380" /></a>
+</p>
 
-### GitOps for data services
+## Tools I use
 
-I connected GitLab CI/CD, Helm, and Argo CD to deploy Airflow, RabbitMQ, and the Crunchy Postgres Operator on Kubernetes.
+<img src="assets/tool-icons.png" alt="Azure, AWS, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, GitLab, and Grafana" width="466" />
 
-```mermaid
-flowchart LR
-    CI[GitLab CI] -->|updates image tag| HELM[Helm repo]
-    HELM -->|desired state| CD[Argo CD]
-    CD -->|reconciles| K8S[Kubernetes]
-```
+Microsoft Certified: Azure Administrator Associate (AZ-104)
 
-- **Kubernetes provisioning** — Wrote Ansible playbooks for highly available clusters with Linux and Windows workers, load-balanced control planes, and ingress routing.
-- **GPU container delivery** — Built GitHub Actions pipelines that package GPU-enabled Ollama images with Docker Buildx, run GPU smoke tests, and publish to GitHub Container Registry.
-- **Observability** — Set up a highly available Elastic Stack with Beats, Heartbeat health checks, index lifecycle policies, and Kibana dashboards.
+<details>
+<summary>Earlier work in embedded systems</summary>
 
-## Toolchain
+I worked on automotive diagnostics and real-time firmware. [STM32 and FreeRTOS project](https://github.com/MoAshraf259/ARM_M4_FreeRTOS_RTC)
 
-| Area | Tools |
-| --- | --- |
-| Cloud and containers | AWS, Amazon EKS, Kubernetes, Docker |
-| Infrastructure automation | Terraform, Terragrunt, Ansible |
-| CI/CD and GitOps | GitHub Actions, GitLab CI/CD, Jenkins, Argo CD, Helm |
-| Observability | Elastic Stack, Prometheus, Grafana |
-
-## Engineering background
-
-My embedded background includes automotive diagnostics and real-time firmware. [Explore my STM32 and FreeRTOS project](https://github.com/MoAshraf259/ARM_M4_FreeRTOS_RTC).
+</details>
