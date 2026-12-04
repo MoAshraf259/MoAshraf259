@@ -15,7 +15,7 @@ I run GPU workloads on Azure and maintain self-hosted GitLab runners on Kubernet
 
 ## Tools
 
-<img src="assets/tool-icons.png" alt="Azure, AWS, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, GitLab, and Grafana" width="403" />
+<img src="assets/tool-icons-light.png" alt="Azure, AWS, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, GitLab, and Grafana" width="403" />
 
 Microsoft Certified: Azure Administrator Associate (AZ-104)
 
